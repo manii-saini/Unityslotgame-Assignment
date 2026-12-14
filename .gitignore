@@ -1,0 +1,19 @@
+# Unity Project gitignore
+# See https://github.com/github/gitignore for additional commands
+Unity/
+*.csproj
+*.sln
+*.user
+*.sln.imtuser
+
+# Build output
+/Build/
+
+# Visual Studio
+.vscode/
+*.pidb
+*.user
+*.suo
+
+# OS
+.DS_Store
