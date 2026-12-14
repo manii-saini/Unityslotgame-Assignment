@@ -79,4 +79,4 @@
   <parameter name="SpinComplete" type="Bool"/>
   <parameter name="SpinDuration" type="Float"/>
   <parameter name="SymbolSwapInterval" type="Float"/>
-</AnimatorController>
+</AnimatorController>// Animation: Sequential reel spinning with delays
