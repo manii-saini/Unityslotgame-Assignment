@@ -237,18 +237,6 @@ public class Symbol : MonoBehaviour
 }
 
 /// <summary>
-/// Enum defining the different symbol types in the game.
-/// </summary>
-public enum SymbolType
-{
-    Cherry,
-    Lemon,
-    Orange,
-    Plum,
-    Bell,
-    Star,
-    Wild
-}
 
 /// <summary>
 /// Factory for creating and managing symbol instances on reels.
