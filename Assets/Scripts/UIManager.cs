@@ -145,4 +145,4 @@ public class UIManager : MonoBehaviour
         SetBettingPanelActive(true);
         SetResultPanelActive(false);
     }
-}
+}// UI: Win/loss message system
