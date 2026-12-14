@@ -327,4 +327,4 @@ public class UIManager : MonoBehaviour
         winMessageText?.text = "Try again!";
         Debug.Log("No win this spin.");
     }
-}
+}/* Add win sound support */
