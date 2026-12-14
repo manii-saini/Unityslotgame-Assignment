@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GameObject guid="00000000000000000000000000000000" resourcePath="Assets/UI/SlotCanvas.prefab">
+  <component type="Canvas">
+    <renderMode>ScreenSpaceOverlay</renderMode>
+    <scaleFactor>1</scaleFactor>
+    <uiScaleMode>ScaleWithScreenSize</uiScaleMode>
+    <referenceResolution x="1920" y="1080"/>
+  </component>
+  <component type="EventSystem"/>
+  
+  <!-- Balance Display -->
+  <GameObject>
+    <component type="TextMeshProUGUI">
+      <text>Balance: $1000</text>
+      <fontSize>32</fontSize>
+      <color x="1" y="1" z="1" w="1"/>
+      <rectTransform>
+        <pivot x="0" y="1"/>
+        <anchoredPosition x="20" y="-20"/>
+        <sizeDelta x="200" y="50"/>
+      </rectTransform>
+    </component>
+    <name>BalanceText</name>
+  </GameObject>
+  
+  <!-- Bet Display -->
+  <GameObject>
+    <component type="TextMeshProUGUI">
+      <text>Bet: $10</text>
+      <fontSize>32</fontSize>
+      <color x="1" y="1" z="1" w="1"/>
+      <rectTransform>
+        <pivot x="0" y="1"/>
+        <anchoredPosition x="200" y="-20"/>
+        <sizeDelta x="150" y="50"/>
+      </rectTransform>
+    </component>
+    <name>BetText</name>
+  </GameObject>
+  
+  <!-- Spin Button -->
+  <GameObject>
+    <component type="Button">
+      <name>SpinButton</name>
+      <onClick>
+        <method name="OnSpinClicked"/>
+      </onClick>
+    </component>
+    <component type="TextMeshProUGUI">
+      <text>Spin</text>
+      <fontSize>40</fontSize>
+      <color x="1" y="1" z="1" w="1"/>
+      <rectTransform>
+        <pivot x="0.5" y="0.5"/>
+        <anchoredPosition x="0" y="0"/>
+        <sizeDelta x="150" y="50"/>
+      </rectTransform>
+    </component>
+  </GameObject>
+  
+  <!-- Betting Panel -->
+  <GameObject>
+    <component type="Panel">
+      <name>BettingPanel</name>
+      <rectTransform>
+        <pivot x="1" y="1"/>
+        <anchoredPosition x="-20" y="-20"/>
+        <sizeDelta x="300" y="150"/>
+      </rectTransform>
+    </component>
+  </GameObject>
+  
+  <!-- Result Message -->
+  <GameObject>
+    <component type="TextMeshProUGUI">
+      <text></text>
+      <fontSize>24</fontSize>
+      <color x="1" y="0" z="0" w="1"/>
+      <rectTransform>
+        <pivot x="0.5" y="1"/>
+        <anchoredPosition x="0" y="-100"/>
+        <sizeDelta x="400" y="50"/>
+      </rectTransform>
+    </component>
+    <name>WinMessage</name>
+  </GameObject>
+  
+  <!-- Slot Reels Container -->
+  <GameObject>
+    <component type="Transform">
+      <name>ReelsContainer</name>
+    </component>
+    <rectTransform>
+      <pivot x="0.5" y="0.5"/>
+      <anchoredPosition x="0" y="0"/>
+      <sizeDelta x="300" y="400"/>
+    </rectTransform>
+    <transform>
+      <child name="Reel_0">
+        <component type="Transform"/>
+        <component type="SlotReel">
+          <reelId>0</reelId>
+        </component>
+      </child>
+      <child name="Reel_1">
+        <component type="Transform"/>
+        <component type="SlotReel">
+          <reelId>1</reelId>
+        </component>
+      </child>
+      <child name="Reel_2">
+        <component type="Transform"/>
+        <component type="SlotReel">
+          <reelId>2</reelId>
+        </component>
+      </child>
+    </transform>
+  </GameObject>
+</GameObject>

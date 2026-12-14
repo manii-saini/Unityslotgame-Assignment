@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GameObject guid="00000000000000000000000000000000" resourcePath="Assets/Prefabs/Symbol.prefab">
+  <component type="Transform">
+    <localPosition x="0" y="0" z="0"/>
+    <localRotation x="0" y="0" z="0" w="1"/>
+    <localScale x="1" y="1" z="1"/>
+  </component>
+  <component type="Symbol">
+    <symbolName>Default</symbolName>
+    <type>Cherry</type>
+  </component>
+  <component type="SpriteRenderer">
+    <sprite>CherrySymbol</sprite>
+    <color x="1" y="1" z="1" w="1"/>
+  </component>
+  <collider2d>
+    <offset x="0" y="0" width="1" height="1"/>
+  </collider2d>
+</GameObject>

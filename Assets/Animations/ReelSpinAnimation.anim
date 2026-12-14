@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AnimationClip fps="60" legacy="True" hideFlags="HideAndDontSave">
+  <name>ReelSpin</name>
+  <length>2.0</length>
+  <curves>
+    <curve path="m_LocalPosition.x">0 0 0 0 1 0</curve>
+    <curve path="m_LocalPosition.y">0 0 0 0 0 0</curve>
+    <curve path="m_LocalRotation.z">0 0 720 0 0 0</curve>
+  </curves>
+  <animationEvents>
+    <event time="1.0">SymbolSwap</event>
+    <event time="2.0">SpinComplete</event>
+  </animationEvents>
+</AnimationClip>

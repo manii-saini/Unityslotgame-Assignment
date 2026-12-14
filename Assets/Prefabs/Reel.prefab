@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GameObject guid="00000000000000000000000000000000" resourcePath="Assets/Prefabs/Reel.prefab">
+  <component type="Transform">
+    <localPosition x="0" y="0" z="0"/>
+    <localRotation x="0" y="0" z="0" w="1"/>
+    <localScale x="1" y="1" z="1"/>
+  </component>
+  <component type="SlotReel">
+    <reelId>0</reelId>
+    <symbolCount>3</symbolCount>
+    <spinDuration>2.0</spinDuration>
+    <symbolSwapInterval>0.1</symbolSwapInterval>
+    <symbols>
+      <symbol>Cherry</symbol>
+      <symbol>Lemon</symbol>
+      <symbol>Orange</symbol>
+    </symbols>
+  </component>
+  <component type="Animator">
+    <controller>Assets/Animations/ReelAnimatorController.controller</controller>
+  </component>
+</GameObject>

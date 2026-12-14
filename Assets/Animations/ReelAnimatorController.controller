@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AnimatorController xsi:noNamespaceSchemaLocation="Assets/Animation/Controllers/AnimatorController.xsd" 
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <state machine="Base Layer.ReelStates">
+    <state name="Reel_0_IDLE" layer="Base Layer">
+      <position x="100" y="100"/>
+      <transitions>
+        <transition to="Reel_0_SPIN">
+          <condition name="IsSpinning" value="true"/>
+          <duration>0.0</duration>
+        </transition>
+      </transitions>
+    </state>
+
+    <state name="Reel_0_SPIN" layer="Base Layer">
+      <position x="300" y="100"/>
+      <parameters>
+        <parameter name="SpinDuration" type="Float" default="2.0"/>
+        <parameter name="SymbolSwapInterval" type="Float" default="0.1"/>
+      </parameters>
+      <transitions>
+        <transition to="Reel_0_IDLE">
+          <condition name="SpinComplete" value="true"/>
+          <duration>0.0</duration>
+        </transition>
+      </transitions>
+    </state>
+
+    <state name="Reel_1_IDLE" layer="Base Layer">
+      <position x="100" y="300"/>
+      <transitions>
+        <transition to="Reel_1_SPIN">
+          <condition name="IsSpinning" value="true"/>
+          <delay>0.3</delay>
+        </transition>
+      </transitions>
+    </state>
+
+    <state name="Reel_1_SPIN" layer="Base Layer">
+      <position x="300" y="300"/>
+      <parameters>
+        <parameter name="SpinDuration" type="Float" default="2.0"/>
+        <parameter name="SymbolSwapInterval" type="Float" default="0.1"/>
+      </parameters>
+      <transitions>
+        <transition to="Reel_1_IDLE">
+          <condition name="SpinComplete" value="true"/>
+          <duration>0.0</duration>
+        </transition>
+      </transitions>
+    </state>
+
+    <state name="Reel_2_IDLE" layer="Base Layer">
+      <position x="100" y="500"/>
+      <transitions>
+        <transition to="Reel_2_SPIN">
+          <condition name="IsSpinning" value="true"/>
+          <delay>0.6</delay>
+        </transition>
+      </transitions>
+    </state>
+
+    <state name="Reel_2_SPIN" layer="Base Layer">
+      <position x="300" y="500"/>
+      <parameters>
+        <parameter name="SpinDuration" type="Float" default="2.0"/>
+        <parameter name="SymbolSwapInterval" type="Float" default="0.1"/>
+      </parameters>
+      <transitions>
+        <transition to="Reel_2_IDLE">
+          <condition name="SpinComplete" value="true"/>
+          <duration>0.0</duration>
+        </transition>
+      </transitions>
+    </state>
+  </state machine>
+
+  <parameter name="IsSpinning" type="Bool"/>
+  <parameter name="SpinComplete" type="Bool"/>
+  <parameter name="SpinDuration" type="Float"/>
+  <parameter name="SymbolSwapInterval" type="Float"/>
+</AnimatorController>
